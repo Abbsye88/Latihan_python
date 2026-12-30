@@ -1,5 +1,6 @@
-def claude(nama):
-    print("selamat malam", nama)
-    print("ada yang saya bantu?")
+def siang(nama, nomor, biaya):
+    print("Hallo selamat datang!")
+    print("Silahkan masuk ", nama, "anda berada pada nomor urut", nomor)
+    print("harga yang anda butuhkan adalah Rp", biaya)
 
-claude("Aditia")
+siang("aditia wahyu nugraha", 30, 5_500_00)
